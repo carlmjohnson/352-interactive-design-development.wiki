@@ -27,3 +27,7 @@
     - [Photoshop Essentials Training](https://www.lynda.com/Photoshop-tutorials/Photoshop-CC-2018-Essential-Training-Basics/625922-2.html)
     - [Design](https://www.lynda.com/Photoshop-tutorials/Welcome/625912/672596-4.html)
     - [Lynda.com Bootstrap 4 Essential Training](https://www.linkedin.com/learning/bootstrap-4-essential-training/introduction?accountId=41910388&u=41910388&success=true&authUUID=rljQBM2CTWaB%2BAYuKzOJpw%3D%3D)
+
+## Resources
+
+- [Wizard Zines](https://wizardzines.com/): Fun short comics with overviews of technical topics like [Heck Yes! CSS](https://wizardzines.com/zines/css/) and [Oh Snip! Git](https://wizardzines.com/zines/oh-shit-git/)
