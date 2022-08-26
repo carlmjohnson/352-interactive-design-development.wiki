@@ -23,6 +23,7 @@
 - [Optimizing Images for web design in Photoshop](https://www.abetterlemonadestand.com/optimizing-images-for-web/)
 
 - _Great photoshop tutorials on LinkedIn Learning_
-[Photoshop Essentials Training](https://www.lynda.com/Photoshop-tutorials/Photoshop-CC-2018-Essential-Training-Basics/625922-2.html)
-[Design](https://www.lynda.com/Photoshop-tutorials/Welcome/625912/672596-4.html)
-[Lynda.com Bootstrap 4 Essential Training](https://www.linkedin.com/learning/bootstrap-4-essential-training/introduction?accountId=41910388&u=41910388&success=true&authUUID=rljQBM2CTWaB%2BAYuKzOJpw%3D%3D)
+
+    - [Photoshop Essentials Training](https://www.lynda.com/Photoshop-tutorials/Photoshop-CC-2018-Essential-Training-Basics/625922-2.html)
+    - [Design](https://www.lynda.com/Photoshop-tutorials/Welcome/625912/672596-4.html)
+    - [Lynda.com Bootstrap 4 Essential Training](https://www.linkedin.com/learning/bootstrap-4-essential-training/introduction?accountId=41910388&u=41910388&success=true&authUUID=rljQBM2CTWaB%2BAYuKzOJpw%3D%3D)
