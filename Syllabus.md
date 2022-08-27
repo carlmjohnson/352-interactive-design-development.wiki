@@ -7,23 +7,23 @@
 
 **Classroom:** KNI 2105
 
-**Instructor:** Carl Johnson
+**Instructor:** Dr. Carl Johnson
 
 **Email:** carlmj@umd.edu
 
 **Cell:** (808) 599-0232
 
-**Office:** 2100L Knight Hall
+**Office:** 2217 Knight Hall
 
 **Prerequisites for JOUR 352:** JOUR 203
 
 **Prerequisites for JOUR 652:** JOUR 501. JOUR 504 is a prerequisite or corequisite
 
-**Class GitHub:** [https://github.com/cjohnson/652-interactive-design-development/](https://github.com/cjohnson/652-interactive-design-development/)
+**Class GitHub:** [https://github.com/cjohnson/352-interactive-design-development/](https://github.com/cjohnson/652-interactive-design-development/)
 
-**Carl's Zoom Address:** https://umd.zoom.us/j/3887824916
+**Dr. Johnson's Zoom Address:** https://umd.zoom.us/j/3887824916
 
-**Useful class** [**links**](https://docs.google.com/document/d/1eo_PRruHsfQsPnbOVNYiDEAcZ6iBM1YMujEK8zwY3DM/edit?usp=sharing)
+**Useful class** [**links**](https://github.com/carlmjohnson/352-interactive-design-development/wiki/Links)
 
 **How our class will work:**
 ----------------------------
@@ -214,7 +214,7 @@ There will be multiple graded exercises that we complete during class and as hom
 
 Students will create a simple HTML/CSS version of their resume through a series of in-class and homework workshops.
 
-**Resume Project (13 percent) / Mockup (3 percent)**
+**Resume Project (15 percent) / Mockup (5 percent)**
 
 Students will create a visually compelling online resume using HTML, CSS and graphic design fundamentals learned in class. This assignment will build on a series of in-class exercises to build a basic HTML resume. Students will be required to submit a series of deliverables in this project, including a design wireframe and mockup.
 
@@ -222,23 +222,19 @@ Students will create a visually compelling online resume using HTML, CSS and gra
 
 The midterm exam will consist of a Q&A section and coding section. The midterm review will consist of a coding exercise.
 
-**Build HTML Frame (1 percent)**
+**Build HTML Frame (2 percent)**
 
 Build an HTML frame to be used as a code base for future assignments.
 
-**Climate Crisis Project (10 percent)**
-
-A series of in-class exercises will lead students through the development of an interactive news presentation. The exercises will walk students through the process of planning, writing, designing and coding an interactive news presentation.
-
-**Data Visualization Project (6 percent)**
+**Data Visualization Project (8 percent)**
 
 Students will create a series of infographics and data visualizations following a series of in-class workshops.
 
-**Final Project (20 percent) / Mockup (3 percent)**
+**Final Project (20 percent) / Mockup (5 percent)**
 
 Students will re-envision a previously published story to create an online visual news story using text, images, video, infographics and data visualizations. Students will be required to submit a series of deliverables in this project, including a design wireframe and mockup.
 
-**Participation (4 percent)**
+**Participation (5 percent)**
 
 Participation grade will be based on student involvement in class discussions, critiques, in-class assignments, and general course participation.
 
