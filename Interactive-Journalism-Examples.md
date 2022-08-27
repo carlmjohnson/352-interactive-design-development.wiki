@@ -2,7 +2,7 @@
 
 ### Collections:
 
-- [2020: The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2020/12/30/us/2020-year-in-graphics.html)** NY Times, 2020
+- **[2020: The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2020/12/30/us/2020-year-in-graphics.html)** NY Times, 2020
 - **[2019: The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2019/12/30/us/2019-year-in-graphics.html)** NY Times, 2019
 - **[2018: The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2018/us/2018-year-in-graphics.html)** NY Times, 2018
 
@@ -101,3 +101,108 @@
 - **[Exploring the solar system](https://www.nytimes.com/interactive/2020/science/exploring-the-solar-system.html)** NYT 2020
 
 - **[How to dress for space](https://www.washingtonpost.com/graphics/2019/business/immersive-space-suits-history-fashion-and-function/)** WaPo 2019
+
+- **[1619 Project](https://www.nytimes.com/interactive/2019/08/14/magazine/1619-america-slavery.html)** NTY Magazine 2019
+
+- **[This Gen X Mess](https://www.nytimes.com/interactive/2019/05/14/style/generation-xers.html)** NY Times, 2019
+
+- **[Mistakes, we’ve drawn a few](https://medium.economist.com/mistakes-weve-drawn-a-few-8cdd8a42d368)** Economist, 2019
+
+- **[The Largest Vocabulary In Hip Hop](https://pudding.cool/projects/vocabulary/)** The Pudding, 2019
+
+- **[The uninhabitable village](https://www.nytimes.com/interactive/2017/10/26/world/middleeast/india-farmers-drought.html)** New York Times
+
+- **[Life in the camps](http://fingfx.thomsonreuters.com/gfx/rngs/MYANMAR-ROHINGYA/010051VB46G/index.html)** Reuters
+
+- **[Rethinking Detroit](https://www.nytimes.com/interactive/2018/04/30/us/detroit-come-back-budget.html?hp&action=click&pgtype=Homepage&clickSource=story-heading&module=second-column-region&region=top-news&WT.nav=top-news)** New York Times
+
+- **[A New Home for the Nation’s Dinosaurs](https://www.washingtonpost.com/graphics/2019/national/nmnh-fossil-hall/?utm_term=.8579ec677a83)** Washington Post
+
+- **[Italia](https://italia.tass.com/)** 
+- **[Houston Flooding](https://www.nytimes.com/interactive/2018/03/22/us/houston-harvey-flooding-reservoir.html)** New York Times
+
+- **[Pudding population viz](https://pudding.cool/2018/10/city_3d/)** Pidding
+
+- **[Concrete and Coral](http://fingfx.thomsonreuters.com/gfx/rngs/CHINA-SOUTHCHINASEA-BUILDING/010070760H9/index.html)** Reuters
+
+- **[Amazon standoff](https://graphics.reuters.com/BRAZIL-INDIGENOUS/010090X815D/index.html)** and **[Ebola Standoff](https://graphics.reuters.com/HEALTH-EBOLA-CONGO/010081G62NR/index.html)** and **[Ocean Tides](https://graphics.reuters.com/OCEANS-TIDE-WARMING/01008124200/index.html)** Reuters
+
+- **[How much hotter is your hometown](https://www.nytimes.com/interactive/2018/08/30/climate/how-much-hotter-is-your-hometown.html)** NY Times
+
+- **[Gone in a generation](https://www.washingtonpost.com/graphics/2019/national/gone-in-a-generation/?utm_term=.015ae43012ee)** Washington Post
+
+- **[Bird Migrations](https://www.nationalgeographic.com/magazine/2018/03/bird-migration-interactive-maps/)** NatGeo
+
+- **[What facebook knows about you](https://www.propublica.org/article/breaking-the-black-box-what-facebook-knows-about-you)** Propublica
+
+- **[Sold for parts](https://www.propublica.org/article/case-farms-chicken-industry-immigrant-workers-and-american-labor-law)** Propublica
+
+- **[Port Covington story](https://www.propublica.org/article/trump-inc-podcast-one-trump-tax-cut-meant-to-help-the-poor-a-billionaire-ended-up-winning-big)** Propublica
+
+- **[Map of every building in the US](https://www.nytimes.com/interactive/2018/10/12/us/map-of-every-building-in-the-united-states.html)** NY Times
+
+- **[1968 Riots](https://www.washingtonpost.com/graphics/2018/local/dc-riots-1968/)** Washington Post
+
+- **[Segregated America](https://www.washingtonpost.com/graphics/2018/national/segregation-us-cities/?utm_term=.654259b77312)** Washington Post
+
+- **[Heroin Addiction](https://www.nytimes.com/interactive/2018/us/addiction-heroin-opioids.html)** NY Times
+
+- **[Intro to Shooting](http://www.espn.com/espn/feature/story/_/id/24504198/the-nba-best-signature-moves-michael-jordan-fadeaway-allen-iverson-crossover#!shooting_0)** ESPN
+
+- **[USS Fitzgerald](https://features.propublica.org/navy-accidents/uss-fitzgerald-destroyer-crash-crystal/?fbclid=IwAR16joTa2V_PSyaQxHah8ygnbqRFJt_nCDl-613IWOa5b0SopQUw08uC8gY)** ProPublica
+
+- **[Gone in a generation](https://www.washingtonpost.com/graphics/2019/national/gone-in-a-generation/?utm_term=.556dee104555)** _Washington Post, January 2019_
+
+- **[One Lawyer, One Day, 194 Felony Cases](https://www.nytimes.com/interactive/2019/01/31/us/public-defender-case-loads.html?action=click&module=Top%20Stories&pgtype=Homepage)** NYT, January 2019
+
+- **[Shot while black](http://www.tampabay.com/projects/2017/investigations/florida-police-shootings/if-youre-black/)** _Tampa Bay Times, April 2017_
+
+- **[Boko Haram](https://www.nytimes.com/interactive/2017/10/25/world/africa/nigeria-boko-haram-suicide-bomb.html)** _New York Times, December 2017_
+
+- **[Women making rock music](https://www.nytimes.com/interactive/2017/09/05/arts/music/25-women-making-best-rock-music-today.html)** _New York Times, August 2017_
+
+- **[NFL Brains](https://www.nytimes.com/interactive/2017/07/25/sports/football/nfl-cte.html)** _New York Times, July 2017_
+
+- **[NFL Rank](http://www.espn.com/espn/feature/story/_/id/24375190/2018-nflrank-predicting-ranking-best-100-players-season)** _ESPN, 2018_
+
+- **[Trump Promise Tracker](https://www.washingtonpost.com/graphics/politics/trump-promise-tracker/?utm_term=.3bb0875f1b02)** _Washington Post, September 2018_
+
+- **[Life without Power](https://www.washingtonpost.com/graphics/2017/national/puerto-rico-life-without-power/)** _Washington Post, December 2017_
+
+- **[The Uber Game](https://ig.ft.com/uber-game/)** _Financial Times, 2017_
+
+- **[MILES OF ICE COLLAPSING INTO THE SEA](https://www.nytimes.com/interactive/2017/05/18/climate/antarctica-ice-melt-climate-change.html)** New York Times, May, 2017
+
+- **[Insider the Taser](http://fingfx.thomsonreuters.com/gfx/rngs/USA-TASER/0100503J07X/index.html)** _Reuters Graphics_
+
+- **[Europe’s shift right](http://fingfx.thomsonreuters.com/gfx/rngs/FRANCE-ELECTION-FARRIGHT/010040TK1SP/index.html)** _Reuters Graphics_
+
+- **[The Science of Hummingbirds](https://www.nationalgeographic.com/magazine/2017/07/the-science-of-hummingbirds/)** _National Geographic, July 2017_
+
+- **[Love Story](http://www.cnn.com/interactive/2016/02/living/love-story/?utm_content=bufferc52ad&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)** _CNN, February 2016_
+
+- **[A Living nightmare](https://theintercept.com/2017/01/10/rikers-island-strip-search-new-york-city-jails-visitors/)** _The Intercept, January 2017_
+
+- **[Vox Borders](https://www.vox.com/a/borders)** _Vox, 2018_
+
+- **[Why I vote](https://apps.texastribune.org/why-texans-vote/)** _The Texas Tribune, November 2017_
+
+- **[NFL Rank](http://www.espn.com/espn/feature/story/_/id/24375190/2018-nflrank-predicting-ranking-best-100-players-season)** _ESPN, 2018_
+
+- **[The Trump Effect](http://fingfx.thomsonreuters.com/gfx/rngs/TRUMP-EFFECT-ENERGY/010051272EC/index.html)** _Returer, 2017_
+
+- **[Fired / Rehired](https://www.washingtonpost.com/graphics/2017/investigations/police-fired-rehired/?utm_term=.d3d1a3ef4d1e)** _The Washington Post, August 2017_
+
+- **[Keep the Beat](http://data.baltimoresun.com/features/keep-the-beat/)** _The Baltimore Sun, August 2017_
+
+- **[Boston. Racism. Image. Reality.](https://apps.bostonglobe.com/spotlight/boston-racism-image-reality/series/image/)** _The Boston Globe, 2017_
+
+- **[Buyouts Won’t Be the Answer for Many Frequent Flooding Victims](https://features.propublica.org/houston-buyouts/hurricane-harvey-home-buyouts-harris-county/)** _ProPublica, November 2017_
+
+- **[How do you speak?](https://www.nytimes.com/interactive/2014/upshot/dialect-quiz-map.html)** _The New York Times, December 2013_
+
+- **[Documenting Hate](https://projects.propublica.org/graphics/hatecrimes?utm_campaign=sprout&utm_medium=social&utm_source=twitter&utm_content=1484664454)** _ProPublica_
+
+- **[We the fans](http://www.espn.com/espn/feature/story/_/id/19045647/we-fans-documentary-official-site-espn#!mike-mark)** _From ESPN_
+
+- **[Inside Abbey Road](https://insideabbeyroad.withgoogle.com/en/welcome)** _From Google_
