@@ -30,6 +30,8 @@
 
 ## More Resources
 
+- [Mozilla Developer Network (MDN)](https://developer.mozilla.org/en-US/): The semi-official documentation for all Web related standards such as HTML elements, CSS properties, JavaScript objects, etc.
+
 - [News Nerdery Slack](https://newsnerdery.slack.com/signup#/domain-signup): Slack group for data journalists and people who make news apps
 
 - [Wizard Zines](https://wizardzines.com/): Fun short comics with overviews of technical topics like [Heck Yes! CSS](https://wizardzines.com/zines/css/) and [Oh Snip! Git](https://wizardzines.com/zines/oh-shit-git/)
