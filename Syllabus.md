@@ -191,16 +191,15 @@ This course is assessed as part of the college’s learning outcomes assessment 
 **Assignment Weights**
 ----------------------
 
-*   Participation (4 percent)
+*   Participation (5 percent)
 *   In-Class Exercises / Homework (25 percent)
 *   Basic HTML resume (5 percent)
-*   Resume Mockup (3 percent)
-*   Resume Project (13 percent)
+*   Resume Mockup (5 percent)
+*   Resume Project (15 percent)
 *   Midterm Review / Exam (10 percent)
-*   Build HTML frame (1 percent)
-*   Climate crisis Project (10 percent)
-*   Data Visualization Project (6 percent)
-*   Final Project Mockup (3 percent)
+*   Build HTML frame (2 percent)
+*   Data Visualization Project (8 percent)
+*   Final Project Mockup (5 percent)
 *   Final Project (20 percent)
 
 **Grade breakdown details**
