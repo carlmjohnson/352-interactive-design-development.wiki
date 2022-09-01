@@ -208,3 +208,9 @@
 - **[We the fans](http://www.espn.com/espn/feature/story/_/id/19045647/we-fans-documentary-official-site-espn#!mike-mark)** _From ESPN_
 
 - **[Inside Abbey Road](https://insideabbeyroad.withgoogle.com/en/welcome)** _From Google_
+
+## Not journalism
+
+- [In Praise of Shadows](https://www.robinrendle.com/essays/in-praise-of-shadows/)
+
+- [Apple.com](https://www.apple.com/macbook-air-m2/)
