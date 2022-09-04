@@ -8,15 +8,15 @@
 
 - [GitHub Pages](https://pages.github.com/)
 
-- [GitHub Cheat Sheet ](https://docs.google.com/document/d/1ocD90wtwuOi-9BuDlKlPfft-1uMCKAVEnMpwLTeU2xA/edit?usp=sharing)
+- [GitHub Cheat Sheet ](https://docs.google.com/document/d/1sSHRfGAChRMg4tklse9ycEyOxbBFLxDCNVzTw6C3_yQ/edit?usp=sharing)
 
 - [Bootstrap](https://getbootstrap.com/)
 
-- HTML reference [1](https://htmldog.com/references/html/tags/) | [2](https://www.w3schools.com/tags/ref_byfunc.asp)
+- HTML reference [MDN](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML) | [W3Schools](https://www.w3schools.com/tags/ref_byfunc.asp)
 
-- CSS reference [1](https://www.htmldog.com/references/css/properties/) | [2](https://www.w3schools.com/cssref/default.asp)
+- CSS reference [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS) | [W3Schools](https://www.w3schools.com/cssref/default.asp)
 
-- [Interactive Journalism Examples](https://docs.google.com/document/d/1f8adVwBCJ4_pbjPbYzLmFm0xt04UfR-sHW-Cm0t8sfc/edit)
+- [Interactive Journalism Examples](https://github.com/carlmjohnson/352-interactive-design-development/wiki/Interactive-Journalism-Examples)
 
 - [Don’t Fear the Internet](http://www.dontfeartheinternet.com/) (web coding videos)
 
