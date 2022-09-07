@@ -19,7 +19,7 @@
 
 **Prerequisites for JOUR 652:** JOUR 501. JOUR 504 is a prerequisite or corequisite
 
-**Class GitHub:** [https://github.com/cjohnson/352-interactive-design-development/](https://github.com/cjohnson/652-interactive-design-development/)
+**Class GitHub:** [https://github.com/carlmjohnson/352-interactive-design-development/](https://github.com/carlmjohnson/352-interactive-design-development/)
 
 **Dr. Johnson's Zoom Address:** https://umd.zoom.us/j/3887824916
 
