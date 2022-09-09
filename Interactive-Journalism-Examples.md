@@ -2,6 +2,7 @@
 
 ### Collections:
 
+- **[2022, Gender and language](https://graphics.reuters.com/GENDER-LANGUAGE/LGBT/mopanqoelva/)** Reuters
 - **[2020: The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2020/12/30/us/2020-year-in-graphics.html)** NY Times, 2020
 - **[2019: The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2019/12/30/us/2019-year-in-graphics.html)** NY Times, 2019
 - **[2018: The Year in Visual Stories and Graphics](https://www.nytimes.com/interactive/2018/us/2018-year-in-graphics.html)** NY Times, 2018
