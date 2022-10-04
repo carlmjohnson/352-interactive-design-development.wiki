@@ -3,3 +3,4 @@
 * [Week Three](https://drive.google.com/drive/folders/1wJh9MxMpdh3QtuUiQrnoLJwyceKMOa7N?usp=sharing) (Sept. 13)
 * [Week Four](https://drive.google.com/drive/folders/1oeUp0_nrngdZQzzqjVTq306z4QbIzBmp?usp=sharing) (Sept. 20)
 * [Week Five](https://drive.google.com/drive/folders/16N-cEGadklD5VFCXTTvCFEaLhqsBw_dK?usp=sharing) (Sept. 27)
+* [Week Six](https://drive.google.com/drive/folders/1q38T0aZRSeE88_kOxL9hdbCIFHPWU25i?usp=sharing) (Oct. 4)
