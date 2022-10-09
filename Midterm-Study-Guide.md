@@ -5,8 +5,8 @@ In the coding section, students will be asked to create a web page from scratch.
 To prepare for the Q&A section, be familiar with the following concepts:
 
 - How to code the basic structure for an HTML page
-- What is the `<head>` in an HTML page and what goes there.
-- What is the `<body>` in an HTML page and what goes there.
+- What is the `<head>` in an HTML page and what goes there
+- What is the `<body>` in an HTML page and what goes there
 - How to code a link
 - What is a `<div>`
 - How to assign classes and IDs to HTML elements
